@@ -23,7 +23,7 @@
 
 ### Step 4.:- select the Move option for design print position in build tack plate and then after select the Rotate option for rotate the design easily printed and used low print material as shown in below figure.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/8736080c-f421-4dd0-bae8-860df6f3583e)
+
 
 ### Step 5.:- select the Scale option for design scale according to build plate area and then after click the start option and select printing option standard as shown in below figure.
 
@@ -43,7 +43,8 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-09 at 9 22 48 AM" src="https://github.com/user-attachments/assets/d0187b53-404d-4719-b82d-0705eb639916" />
+<img width="1081" height="578" alt="Screenshot 2026-12-09 155808" src="https://github.com/user-attachments/assets/eb69ac0b-ee7d-4a9f-affd-6e084aae74f9" />
+
 
 ### Name: B VIJAYKUMAR
 ### Register Number:26015211
